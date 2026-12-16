@@ -32,47 +32,47 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-14 by Norges Bank — 37 rates. Updated 2026-12-15.</summary>
+<summary>Table as text: published 2026-12-15 by Norges Bank — 37 rates. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | NOK | middle | 6.4943 |
-| BDT | NOK | middle | 0.0803 |
-| BRL | NOK | middle | 1.737 |
-| BYN | NOK | middle | 3.3012 |
-| CAD | NOK | middle | 6.9449 |
-| CHF | NOK | middle | 11.5726 |
-| CNY | NOK | middle | 1.4965 |
-| CZK | NOK | middle | 0.4393 |
-| DKK | NOK | middle | 1.4407 |
-| EUR | NOK | middle | 10.7695 |
-| GBP | NOK | middle | 12.8917 |
-| HKD | NOK | middle | 1.2785 |
-| HUF | NOK | middle | 0.029253 |
-| IDR | NOK | middle | 0.00054374 |
-| ILS | NOK | middle | 3.0145 |
-| INR | NOK | middle | 0.10862 |
-| ISK | NOK | middle | 0.0787 |
-| JPY | NOK | middle | 0.061869 |
-| KRW | NOK | middle | 0.007556 |
-| MMK | NOK | middle | 0.004769 |
-| MXN | NOK | middle | 0.5024 |
-| MYR | NOK | middle | 2.3992 |
-| NZD | NOK | middle | 5.3732 |
-| PHP | NOK | middle | 0.1562 |
-| PKR | NOK | middle | 0.0362 |
-| PLN | NOK | middle | 2.4113 |
-| RON | NOK | middle | 2.0135 |
-| SEK | NOK | middle | 0.9538 |
-| SGD | NOK | middle | 7.7101 |
-| THB | NOK | middle | 0.29402 |
-| TRY | NOK | middle | 0.1955 |
-| TWD | NOK | middle | 0.30296 |
-| TWI | NOK | middle | 123.11 |
-| USD | NOK | middle | 10.0144 |
-| VND | NOK | middle | 0.000385 |
-| XDR | NOK | middle | 13.33505 |
-| ZAR | NOK | middle | 0.5699 |
+| AUD | NOK | middle | 6.5092 |
+| BDT | NOK | middle | 0.0808 |
+| BRL | NOK | middle | 1.7474 |
+| BYN | NOK | middle | 3.3255 |
+| CAD | NOK | middle | 7.0013 |
+| CHF | NOK | middle | 11.635 |
+| CNY | NOK | middle | 1.5084 |
+| CZK | NOK | middle | 0.44276 |
+| DKK | NOK | middle | 1.4507 |
+| EUR | NOK | middle | 10.845 |
+| GBP | NOK | middle | 12.9593 |
+| HKD | NOK | middle | 1.2898 |
+| HUF | NOK | middle | 0.029434 |
+| IDR | NOK | middle | 0.00054867 |
+| ILS | NOK | middle | 3.0104 |
+| INR | NOK | middle | 0.10984 |
+| ISK | NOK | middle | 0.0794 |
+| JPY | NOK | middle | 0.062356 |
+| KRW | NOK | middle | 0.007532 |
+| MMK | NOK | middle | 0.004812 |
+| MXN | NOK | middle | 0.5108 |
+| MYR | NOK | middle | 2.4173 |
+| NZD | NOK | middle | 5.4079 |
+| PHP | NOK | middle | 0.15772 |
+| PKR | NOK | middle | 0.03655 |
+| PLN | NOK | middle | 2.4286 |
+| RON | NOK | middle | 2.0285 |
+| SEK | NOK | middle | 0.9558 |
+| SGD | NOK | middle | 7.767 |
+| THB | NOK | middle | 0.29745 |
+| TRY | NOK | middle | 0.1972 |
+| TWD | NOK | middle | 0.30521 |
+| TWI | NOK | middle | 123.83 |
+| USD | NOK | middle | 10.1044 |
+| VND | NOK | middle | 0.000388 |
+| XDR | NOK | middle | 13.44043 |
+| ZAR | NOK | middle | 0.5746 |
 
 </details>
 
